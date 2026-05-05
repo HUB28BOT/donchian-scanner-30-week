@@ -1,0 +1,1 @@
+worker: python donchian_scanner.py
